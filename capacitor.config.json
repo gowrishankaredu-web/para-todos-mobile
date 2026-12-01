@@ -1,0 +1,8 @@
+{
+  "appId": "com.gowrishankar.paratodos",
+  "appName": "Para Todos",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#071321"
+  }
+}

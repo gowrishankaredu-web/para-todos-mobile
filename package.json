@@ -1,0 +1,30 @@
+{
+  "name": "para-todos-mobile",
+  "version": "3.0.0",
+  "description": "Para Todos 3.0 - premium offline-first music, podcast and audiobook player",
+  "private": true,
+  "scripts": {
+    "serve": "npx --yes serve www",
+    "add-android": "cap add android",
+    "icons": "npx --yes @capacitor/assets generate --android",
+    "sync": "cap sync android",
+    "android": "cap sync android && cap open android"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gowrishankaredu-web/para-todos-mobile.git"
+  },
+  "author": "Gowri Shankar V R",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gowrishankaredu-web/para-todos-mobile/issues"
+  },
+  "homepage": "https://github.com/gowrishankaredu-web/para-todos-mobile#readme",
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3"
+  }
+}
